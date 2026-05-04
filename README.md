@@ -13,16 +13,16 @@ Proyecto para venta de productos faciales CleanSkin: Agua Miscelar, Exfoliante F
 - Buscador, filtro por categorías, detalle de producto, carrito, quitar productos y comprar.
 
 ## Firebase
-1. Crear proyecto en Firebase Console.
+1. Firebase Console.
 2. Activar Authentication > Email/Password.
 3. Crear Firestore Database.
-4. Instalar CLI:
+4. CLI:
 ```bash
 npm install -g firebase-tools
 firebase login
 firebase init functions firestore
 ```
-5. Copiar estos archivos al proyecto Firebase.
+5. Firebase.
 6. Instalar dependencias:
 ```bash
 cd functions
@@ -30,7 +30,7 @@ npm install
 cd ..
 firebase deploy --only functions,firestore:rules
 ```
-7. Instalar extensión oficial **Trigger Email from Firestore** y configurarla para escuchar la colección `mail`.
+7. **Trigger Email from Firestore** configurar `mail`.
 
 ## Postman
 Base URL ejemplo: `https://REGION-PROJECT_ID.cloudfunctions.net`
@@ -71,9 +71,9 @@ flutterfire configure
 flutter run
 ```
 
-Reemplazar en `lib/services/purchase_service.dart` la constante `purchaseUrl` por la URL real de `purchaseApi`.
+`lib/services/purchase_service.dart` `purchaseUrl` `purchaseApi`.
 
-## Subir a GitHub
+## GitHub
 ```bash
 git init
 git add .
@@ -82,4 +82,4 @@ git branch -M main
 git remote add origin https://github.com/TU_USUARIO/cleanskin-app.git
 git push -u origin main
 ```
-Luego copiar el enlace del repositorio y enviarlo por el medio solicitado.
+
